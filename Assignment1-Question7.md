@@ -21,5 +21,5 @@ p-value < 0.05, reject null hypothesis.
 ####(iii)
 
 true variance = 5
-![](http://mathurl.com/hxgftn7)
-![](http://mathurl.com/hslp592)
+![](http://mathurl.com/hxgftn7.png)
+![](http://mathurl.com/hslp592.png)
