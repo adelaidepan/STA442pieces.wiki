@@ -23,4 +23,7 @@ p-value < 0.05, reject null hypothesis.
 true variance = 5
 
 ![](http://mathurl.com/hxgftn7.png)
+
 ![](http://mathurl.com/hslp592.png)
+
+![](http://mathurl.com/jbtmbfx.png)
