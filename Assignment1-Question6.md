@@ -22,4 +22,5 @@ boxplot(sat$diff)
 qqnorm(sat$diff)
 qqline(sat$diff)
 ```
-![](https://raw.githubusercontent.com/adelaidepan/school-project-STA442/a1q6boxplot.png)
+
+![](https://cloud.githubusercontent.com/assets/22381313/18790401/a3886934-817c-11e6-961b-faa614d96136.png)
