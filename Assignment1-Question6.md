@@ -24,3 +24,4 @@ qqline(sat$diff)
 ```
 
 ![](https://cloud.githubusercontent.com/assets/22381313/18790401/a3886934-817c-11e6-961b-faa614d96136.png)
+![](https://cloud.githubusercontent.com/assets/22381313/18790444/c7085676-817c-11e6-80f8-56630a252d3b.png)
