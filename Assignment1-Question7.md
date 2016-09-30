@@ -31,8 +31,9 @@ true variance = 5
 
 ![](http://mathurl.com/jbtmbfx.png)
 ```
-#power
-1-pchisq( qchisq(0.95,24)*4/5, 24)
+> #power
+> 1-pchisq( qchisq(0.95,24)*4/5, 24)
+[1] 0.2152017
 ```
 
 ```
