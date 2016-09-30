@@ -44,3 +44,29 @@ mean of the differences
 In the paired t-test, the p-value is 2.2e-16, much smaller than than alpha, we reject ![](http://mathurl.com/gldce7o.png).
 
 In other words, verbal and math SAT test are not equally difficult on average for this population of students, verbal test is more difficult and its average score is -53.785 less than math.
+
+```
+> summary(glm(GPA ~ VERBAL*MATH, data = sat))
+
+Call:
+glm(formula = GPA ~ VERBAL * MATH, data = sat)
+
+Deviance Residuals: 
+     Min        1Q    Median        3Q       Max  
+-1.70361  -0.37563   0.03068   0.40966   1.22812  
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)
+(Intercept) -1.194e+00  2.792e+00  -0.428    0.669
+VERBAL       5.350e-03  4.687e-03   1.141    0.255
+MATH         3.770e-03  4.284e-03   0.880    0.380
+VERBAL:MATH -4.666e-06  7.137e-06  -0.654    0.514
+
+(Dispersion parameter for gaussian family taken to be 0.3015686)
+
+    Null deviance: 67.011  on 199  degrees of freedom
+Residual deviance: 59.107  on 196  degrees of freedom
+AIC: 333.78
+
+Number of Fisher Scoring iterations: 2
+```
