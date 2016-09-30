@@ -38,7 +38,7 @@ Estimated effects may be unbalanced
 ```
 
 ```
-> anova(aov(test.vm))
+> anova(test.vm)
 Analysis of Variance Table
 
 Response: VERBAL
