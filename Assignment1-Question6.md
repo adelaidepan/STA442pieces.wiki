@@ -1,3 +1,57 @@
+
+```
+> test.vm <- lm(VERBAL~MATH , data = sat)
+> 
+> summary(test.vm)
+
+Call:
+lm(formula = VERBAL ~ MATH, data = sat)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-179.816  -45.389    0.229   51.760  203.708 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 398.41742   49.24189   8.091 5.85e-14 ***
+MATH          0.30367    0.07542   4.026 8.06e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 70.58 on 198 degrees of freedom
+Multiple R-squared:  0.07568,	Adjusted R-squared:  0.07101 
+F-statistic: 16.21 on 1 and 198 DF,  p-value: 8.063e-05
+```
+
+```
+> aov(test.vm)
+Call:
+   aov(formula = test.vm)
+
+Terms:
+                    MATH Residuals
+Sum of Squares   80761.5  986351.0
+Deg. of Freedom        1       198
+
+Residual standard error: 70.58024
+Estimated effects may be unbalanced
+```
+
+```
+> anova(aov(test.vm))
+Analysis of Variance Table
+
+Response: VERBAL
+           Df Sum Sq Mean Sq F value    Pr(>F)    
+MATH        1  80762   80762  16.212 8.063e-05 ***
+Residuals 198 986351    4982                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+```
+
+
+---
+
 First state the null hypothesis:
 ![](http://mathurl.com/zu58hk9.png) which means ![](http://mathurl.com/jp3tvjd.png)
 
